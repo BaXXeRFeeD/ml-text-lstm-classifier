@@ -1,8 +1,5 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/rvmmtqMl)
-# lab-template
+# LSTM Text Classifier
 
-Шаблонный репозиторий лабораторный по курсу Машинного Обучения
+Text classification pipeline implemented with PyTorch.
 
-Используйте ссылку на задания в Github Classroom, чтобы преподаватель мог проверить ваш код
-
-Загружайте код в main ветку, чтобы github classroom корректно создавал Feedback Pull Request. Следите за комментариями в этом pull request, чтобы не задерживать ответ вашему преподавателю
+The model uses embeddings, an LSTM encoder, Dropout and AdamW, with separate train, validation and test stages and tracked training metrics.
